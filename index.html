@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="UTF-8" /> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="./style.css" />
+<title> simple counter app </title>
+  </head>
+  <body>
+    <main class="card">
+      <h1> CLICK COUNTER</h1>
+      <p class ="subtitle">A simple counter app </p>  
+      <div class="counter" id="counterValue"> 0 </div>
+      <label for ="stepInput" class="stepInput">
+        step: <input type="number" id="stepInput" value="1" min="1"/>     
+       </label>
+
+<div class="buttons">
+  <button id="decreaseBtn" class="Btn btn-decreased"> Decrease</button>
+  <button  id="increaseBtn" class="Btn btn-increased">Increase</button>
+  <button id="resetBtn"  class="Btn btn-reset"> Reset</button>
+</div>
+
+<p id="hint" class="hint"></p>
+
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
